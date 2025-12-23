@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main() {
+    int speed;
+    printf("Enter speed: ");
+    scanf("%d", &speed);
+
+    if (speed > 80)
+        printf("Overspeed Warning!");
+    else
+        printf("Speed Normal");
+    return 0;
+}
